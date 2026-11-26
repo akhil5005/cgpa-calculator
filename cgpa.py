@@ -2,10 +2,8 @@
 # UCS745 - Cloud and DevOps Lab
 
 def calculate_cgpa(grades, credits):
-    total = 0
-    for g in grades:
-        total = total + g
-    return total / len(grades)
+    # simple average, rounded to 2 places inside the function itself
+    return round(sum(grades) / len(grades), 2)
 
 
 if __name__ == "__main__":
