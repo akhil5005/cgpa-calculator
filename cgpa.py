@@ -2,10 +2,11 @@
 # UCS745 - Cloud and DevOps Lab
 
 def calculate_cgpa(grades, credits):
-    total = 0
-    for g in grades:
-        total = total + g
-    return total / len(grades)
+    # weighted CGPA -> each subject counts as per its credits
+    weighted_sum = 0
+    for g, c in zip(grades, credits):
+        weighted_sum += g * c
+    return weighted_sum / sum(credits)
 
 
 if __name__ == "__main__":
